@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Test LiveChat</title>
+    <!-- Đoạn mã LiveChat sẽ dán ở đây -->
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://livechat.octopush.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.defer = true;
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: 'qjPurqfnWR6ZUXAJariQp9HY',
+            baseUrl: BASE_URL
+          });
+          setTimeout(function() {
+            if (window.$chatwoot) {
+              window.$chatwoot.setLocale('en');
+            }
+          }, 1000);
+        }
+      })(document,"script");
+    </script>        
+</head>
+<body>
+    <h1>Website thử nghiệm LiveChat</h1>
+    <p>Đây là trang test tích hợp LiveChat.</p>
+
+    <!-- Mã LiveChat sẽ được dán ở đây -->    
+    <script>
+      (function(d,t) {
+        var BASE_URL="https://livechat.octopush.com";
+        var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+        g.src=BASE_URL+"/packs/js/sdk.js";
+        g.defer = true;
+        g.async = true;
+        s.parentNode.insertBefore(g,s);
+        g.onload=function(){
+          window.chatwootSDK.run({
+            websiteToken: 'qjPurqfnWR6ZUXAJariQp9HY',
+            baseUrl: BASE_URL
+          });
+          setTimeout(function() {
+            if (window.$chatwoot) {
+              window.$chatwoot.setLocale('en');
+            }
+          }, 1000);
+        }
+      })(document,"script");
+    </script>        
+</body>
+</html>
